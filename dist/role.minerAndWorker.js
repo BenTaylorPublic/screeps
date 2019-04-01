@@ -66,7 +66,5 @@ exports.roleMinerAndWorker = {
                 creep.moveTo(creep.room.controller);
             }
         }
-        //Sync memory
-        creep.memory = minerAndWorker;
     }
 };

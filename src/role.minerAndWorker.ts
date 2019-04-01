@@ -68,8 +68,5 @@ export const roleMinerAndWorker: any = {
                 creep.moveTo(creep.room.controller as StructureController);
             }
         }
-
-        //Sync memory
-        creep.memory = minerAndWorker;
     }
 };
