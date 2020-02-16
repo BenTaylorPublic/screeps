@@ -6,7 +6,7 @@ import {ReportController} from "../../reporting/report-controller";
 export class Stage6_25 {
     /*
     6.25 ->  6.5 : Room has >= 3 tower
-    6 <-  6.5 : Room has < 3 tower
+    6.25 <-  6.5 : Room has < 3 tower
     */
     public static up(myRoom: MyRoom, room: Room): boolean {
         this.step(myRoom, room);
